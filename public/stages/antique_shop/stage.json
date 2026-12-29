@@ -1,0 +1,48 @@
+{
+  "id": "antique_shop",
+  "version": 1,
+  "name": "アンティークショップ",
+  "size": {
+    "w": 4096,
+    "h": 3072
+  },
+  "lightDir": [
+    0.6,
+    0.8
+  ],
+  "background": {
+    "tiles": [
+      {
+        "src": "bg/tile_0_0.webp",
+        "x": 0,
+        "y": 0,
+        "w": 2048,
+        "h": 2048
+      },
+      {
+        "src": "bg/tile_1_0.webp",
+        "x": 2048,
+        "y": 0,
+        "w": 2048,
+        "h": 2048
+      },
+      {
+        "src": "bg/tile_0_1.webp",
+        "x": 0,
+        "y": 2048,
+        "w": 2048,
+        "h": 1024
+      },
+      {
+        "src": "bg/tile_1_1.webp",
+        "x": 2048,
+        "y": 2048,
+        "w": 2048,
+        "h": 1024
+      }
+    ],
+    "preview": "bg/preview.webp"
+  },
+  "foreground": [],
+  "slots": []
+}
