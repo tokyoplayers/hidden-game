@@ -1,4 +1,6 @@
 import './style.css';
+// eval禁止の環境（厳しいセキュリティ設定のページ内など）でも動くようにする
+import 'pixi.js/unsafe-eval';
 import { Application } from 'pixi.js';
 import { registerSW } from 'virtual:pwa-register';
 import type { StageDef } from '../core/types';
@@ -13,7 +15,8 @@ async function boot() {
   suppressBrowserGestures();
   void setupDebug();
   void requestPersistentStorage();
-  registerSW({ immediate: true });
+  // 埋め込み環境（アーティファクト等）ではService Workerが使えないので、失敗しても続行する
+  try { registerSW({ immediate: true }); } catch { /* オフライン機能なしで動作 */ }
 
   const stageEl = document.getElementById('stage')!;
   const app = new Application();
